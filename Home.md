@@ -1,7 +1,7 @@
 # Welcome to the 2017-11-19-1900(subject to change) wiki! #
 
 
-## What is it?/What will this do?##
+## What is it?/What will this do? ##
 
 - This is a chat program WIP between currently 2 friends wanting to learn and apply C# to a real life example.
     -Our goal is to learn and apply the use of sockets, encoding/encryption, and the ability to format code so that it doesn't look like absolute garbage.
