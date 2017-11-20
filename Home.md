@@ -12,6 +12,8 @@
 - It will be a client-server model. Server will manage roles/permissions, and will be able to be run on Linux or Windows.
 Client will also be on Windows and Linux.
 
+- There will be occasional cursing. I apologize in advance about the vulgarity.
+
 - Client will be customizable with a Dark, Light, or Night theme to begin with.
 
 - Server will be in a separate repository, and may be later on actual release.
