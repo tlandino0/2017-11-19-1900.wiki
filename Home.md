@@ -1,5 +1,7 @@
 # Welcome to the 2017-11-19-1900(subject to change) wiki! #
 
+##Currently, tlandino0 isn't pushing commits. This is due to the semester being almost over, and the need to focus on exams and school work. He will most likely be back occasionally, but will be back in a couple of weeks. Rest assured, both this project and the server side project are still being worked on.##
+
 
 ## What is it?/What will this do? ##
 
